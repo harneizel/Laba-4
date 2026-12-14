@@ -29,7 +29,7 @@ class QuickSort(Sorting):
         return self.sort(left) + [a] + self.sort(right)
 
 class Sorter:
-    def init(self):
+    def __init__(self):
         self.strategy = None
     def setStrategy(self, strategy):
         self.strategy = strategy
@@ -47,13 +47,13 @@ class RqType(Enum):
     type2 = 2
 
 class Request:
-    def init(self, type):
+    def __init__(self, type):
         self.type = type
     def getType(self):
         return self.type
 
 class Handler(ABC):
-    def init(self):
+    def __init__(self):
         self.next = None
     def set_next(self, next):
         self.next = next
@@ -92,7 +92,7 @@ class Iterator(ABC):
         pass
 
 class arrIterator(Iterator):
-    def init(self, items):
+    def __init__(self, items):
         self.items = items
         self.pos = 0
     def has(self):
